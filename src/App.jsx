@@ -1,7 +1,7 @@
 
 import './css/App.css';
 import NavBar from './components/NavBar';
-import Fav from './pages/fav';
+import Fav from './pages/Fav';
 import Home from './pages/Home';
 import {Routes, Route} from "react-router-dom";
 import {MovieFavsContext} from './context/MovieFavsContext';
